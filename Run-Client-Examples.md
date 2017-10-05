@@ -10,7 +10,12 @@ This tutorial will walk through the steps required to run the [OpenDXL Python Cl
 
 ### Copy and Paste
 
+The following table details how to perform copy and paste operations in the terminal:
 
+| Operating System | Copy | Paste |
+|------------------|------|-------|
+| Windows | **`CTRL+INSERT`** | **`SHIFT+INSERT`** |
+| Mac | **`COMMAND+C`** | **`COMMAND+V`** |
 
 ### Connect to Environment Console
 

@@ -10,7 +10,7 @@ This tutorial will walk through the steps required to run the [OpenDXL Python Cl
 
 ### Copy and Paste
 
-The following table details how to perform copy and paste operations in the terminal:
+Throughout this tutorial commands will be copied into the OpenDXL Environment terminal. The following table details how to perform copy and paste operations within the terminal:
 
 | Operating System | Copy | Paste |
 |------------------|------|-------|

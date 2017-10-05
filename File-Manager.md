@@ -19,3 +19,8 @@ The following table describes the action buttons that reside across the bottom o
 | [[images/renamebutton.png]] | Rename | Displays a dialog that allows for the last selected file/folder to be renamed. |
 | [[images/viewbutton.png]] | View | Displays viewer with the contents of the last selected file/folder. If the selected item is a folder, details about its contents are displayed. |
 | [[images/editbutton.png]] | Edit | Displays editor with the contents of the last selected file/folder. If the selected item is a folder, details about its contents are displayed.<br><br>See the [File Editor page](File-Editor) page for detailed information regarding the file editor. |
+| [[images/newdirectorybutton.png]] | New Directory |  |
+| [[images/deletebutton.png]] | Delete |  |
+| [[images/menubutton.png]] | Menu |  |
+| [[images/settingsbutton.png]] | Settings |  |
+| [[images/terminalbutton.png]] | Terminal |  |

@@ -61,7 +61,7 @@ To validate that the OpenDXL Environment is running successfully, click on the *
 
 ## OpenDXL Broker Management Console
 
-To confirm that the environment console is running correctly, open a browser and navigate to the IP address and port (8000) of the console. To determine the IP address and port refer to the **`PUBLISHED IP:PORT`** portion of the Kitematic interface within the  **`Hostname/Ports`** sub-tab within **`Settings`**. (see [Configure Container Ports](#configure-container-ports) section above).
+To confirm that the environment console is running correctly, open a browser and navigate to the IP address and port (8000) of the console. To determine the IP address and port refer to the **`PUBLISHED IP:PORT`** portion of the Kitematic interface within the  **`Hostname/Ports`** sub-tab of **`Settings`**. (see [Configure Container Ports](#configure-container-ports) section above).
 
 [ ![](images/console-login.png) ](images/console-login.png)
 

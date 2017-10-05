@@ -71,14 +71,6 @@ c2b26ba4ba52        opendxl/opendxl-environment   "cloudcmd"               About
 
 Ensure that the container named "opendxl-environment" (the name specified when creating the container) has a status of running (up).
 
-## Validate Logging and Configuration Files
-
-To validate that the OpenDXL Broker logging and configuration files have been created successfully, examine the contents of the `opendxl-broker` folder that was created [previously](#create-opendxl-directory-stucture).
-
-[ ![](images/kitematic-install-files.png) ](images/kitematic-install-files.png)
-
-The contents of the `opendxl-broker` folder should look similar to the screen shot above.
-
 ## OpenDXL Broker Management Console
 
 To confirm that the management console is running correctly, open a browser and navigate to the IP address and port (8443) of the management console using `https`. 

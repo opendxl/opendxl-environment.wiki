@@ -17,14 +17,14 @@ opendxl\
 
 ## Create Docker Container
 
-The next step is to execute the Docker `run` command to create the OpenDXL Broker container.
+The next step is to execute the Docker `run` command to create the OpenDXL Environment container.
 
 ### Run Command Structure
 
 The structure of the Docker `run` command line is as follows:
 
 ``
-docker run -d --name <container-name> -p <host-console-port>:8443 -p <host-broker-port>:8883 -v <host-log-and-config-dir>:/dxlbroker-volume opendxl/opendxl-broker
+docker run -d --name <container-name> -p <environment-console-port>:8000 -v <opendxl-root-dir>:/dxlenvironment-volume opendxl/opendxl-environment
 ``
 
 The parameters are as follows:

@@ -11,6 +11,6 @@ The following table details how to perform cut, copy, paste, and undo commands i
 
 ### Context Menu
 
-The context menu displays actions that can be performed on the selected files/folders. Some of these actions duplicate functionality already available via the buttons on the bottom of the interface (view, edit, delete, etc.) while others are unique to this menu (cut, copy, paste, etc.).
+Right clicking in the editor will display the following context menu. The context menu includes several editor operations including `save` along with their associated keyboard shortcuts.
 
 [[images/contextmenu.png]] 

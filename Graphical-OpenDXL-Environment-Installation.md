@@ -65,4 +65,4 @@ To confirm that the environment console is running correctly, open a browser and
 
 [ ![](images/console.png) ](images/console.png)
 
-The browser should display the management console as shown above. See the [Management Console Documentation](Console-Overview) for more information on using the console (including login information).
+The browser should display the environment console as shown above. See the [Environment Console Documentation](Console-Overview) for more information on using the console.

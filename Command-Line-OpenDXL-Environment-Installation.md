@@ -39,9 +39,9 @@ The parameters are as follows:
 
 The following is an example of a Docker `run` command for a Windows host system:
 
-`
-docker run -d --name opendxl-broker -p 8443:8443 -p 8883:8883 -v /c/Users/myuser/opendxl/opendxl-broker:/dxlbroker-volume opendxl/opendxl-broker
-`
+```
+docker run -d --name opendxl-environment -p 8000:8000 -v /c/Users/myuser/opendxl:/dxlenvironment-volume opendxl/opendxl-environment
+```
 ### Example Run Command Output
 
 If the command is successful, the output should appear similar to the following:

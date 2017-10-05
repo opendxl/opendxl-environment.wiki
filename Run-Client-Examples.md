@@ -18,3 +18,7 @@ Next, click on the **`Terminal`** button as shown above to display a [terminal](
 
 ### Change to `/opendxl` directory
 
+Next type the following command to switch to the **`/opendxl`** root directory (as shown below).
+
+
+[ ![](images/tut1.png)](images/tut1.png)

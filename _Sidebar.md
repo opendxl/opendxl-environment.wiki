@@ -6,7 +6,6 @@
 * [[Installation]]
   * [Graphical](Graphical-OpenDXL-Environment-Installation) (Kitematic)
   * [Command Line](Command-Line-OpenDXL-Environment-Installation)
-* [[Configuration and Logging]]
 * [[FAQ]]
 
 **Environment Web Console**

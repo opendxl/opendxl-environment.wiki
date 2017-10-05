@@ -35,7 +35,9 @@ In this step, a local clone of the [OpenDXL Python Client](https://github.com/op
 To clone the repository execute the following command:
 
 ```
-
+git clone https://github.com/opendxl/opendxl-client-python.git
 ```
+
+The output should appear as follows:
 
 [ ![](images/tut3.png)](images/tut3.png)

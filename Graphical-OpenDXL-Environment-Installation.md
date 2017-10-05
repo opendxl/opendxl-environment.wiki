@@ -17,7 +17,7 @@ opendxl\
 
 ## Create Docker Container
 
-The next step is to pull the OpenDXL Broker Docker image from Docker Hub and create a local container. 
+The next step is to pull the OpenDXL Environment Docker image from Docker Hub and create a local container. 
 
 [ ![](images/kitematic-install-1.png) ](images/kitematic-install-1.png)
 

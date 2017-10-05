@@ -13,10 +13,6 @@ The URL format for the console is as follows:
 
 See the following Wiki pages for details on the console:
 
-* [[Login Page]]
-* [[Fabric Monitor Page]]
-* [[Generate Client Configuration Page]]
-* [[Broker Details Page]]
-
-
-
+* [[File Manager]]
+* [[File Editor]]
+* [[Terminal]]

@@ -8,9 +8,9 @@ The terminal allows access to a **`bash`** shell for the purpose of executing co
 
 The directory **`/opendxl`** maps to the **`VOLUME`** location that was specified when the container was created (see [Configure Volume](Graphical-OpenDXL-Environment-Installation#configure-volume) for more details).
 
-### Cut, Copy and Paste Operations
+### Copy and Paste Operations
 
-The following table details how to perform cut, copy, and paste operations in the terminal:
+The following table details how to perform copy and paste operations in the terminal:
 
 | Operating System | Copy | Paste |
 |------------------|------|-------|

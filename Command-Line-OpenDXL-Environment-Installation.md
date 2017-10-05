@@ -71,9 +71,9 @@ c2b26ba4ba52        opendxl/opendxl-environment   "cloudcmd"               About
 
 Ensure that the container named "opendxl-environment" (the name specified when creating the container) has a status of running (up).
 
-## OpenDXL Broker Management Console
+## OpenDXL Environment Console
 
-To confirm that the management console is running correctly, open a browser and navigate to the IP address and port (8443) of the management console using `https`. 
+To confirm that the environment console is running correctly, open a browser and navigate to the IP address and port (8000) of the console. 
 
 To determine the host IP address execute the following Docker command:
 
@@ -85,6 +85,6 @@ The output should appear similar to the following:
 
 [ ![](images/console-login.png) ](images/console-login.png)
 
-The browser should display the management console as shown above. See the [Management Console Documentation](Console-Overview) for more information on using the console (including login information).
+The browser should display the environment console as shown above. See the [Management Console Documentation](Console-Overview) for more information on using the console (including login information).
 
 

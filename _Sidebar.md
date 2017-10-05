@@ -11,8 +11,8 @@
 **Environment Web Console**
 
 * [Overview](Console-Overview)
-* [[Login Page]]
-* [[Fabric Monitor Page]]
-* [[Generate Client Configuration Page]]
-* [[Broker Details Page]]
+* [[File Manager]]
+* [[File Editor]]
+* [[Shell]]
+
 

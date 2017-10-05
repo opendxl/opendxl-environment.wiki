@@ -15,3 +15,6 @@ The first step is to connect to the OpenDXL Environment Console as shown below.
 [ ![](images/tut1.png)](images/tut1.png)
 
 Next, click on the **`Terminal`** button as shown above to display a [terminal](Terminal) for the environment.
+
+### Change to `/opendxl` directory
+

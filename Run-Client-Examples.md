@@ -30,4 +30,4 @@ The output should appear as follows:
 
 ### Clone OpenDXL Python Client GitHub Repository
 
-In this step, a local clone of the OpenDXL Python Client GitHub repository will be created. This repository contains the examples that will be run in the subsequent steps of this tutorial.
+In this step, a local clone of the [OpenDXL Python Client](https://github.com/opendxl/opendxl-client-python) GitHub repository will be created. This repository contains the examples that will be run in the subsequent steps of this tutorial.

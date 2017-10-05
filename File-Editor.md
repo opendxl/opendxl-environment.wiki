@@ -6,7 +6,7 @@ The following table details how to perform cut, copy, paste, and undo commands i
 
 | Operating System | Cut | Copy | Paste | Undo |
 |------------------|-----|------|-------|------|
-| Windows | **`CTRL+X`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`SHIFT+DELETE`** | **`CTRL+C`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`CTRL+INSERT`** | **`CTRL+V`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`SHIFT+INSERT`** | |
+| Windows | **`CTRL+X`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`SHIFT+DELETE`** | **`CTRL+C`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`CTRL+INSERT`** | **`CTRL+V`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`SHIFT+INSERT`** | **`CTRL+Z`** |
 
 As highlighted in the screen shot above, the `opendxl` directory that was created during the installation process is mapped to `/opendxl` within the container.
 

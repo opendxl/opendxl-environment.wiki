@@ -63,6 +63,6 @@ To validate that the OpenDXL Environment is running successfully, click on the *
 
 To confirm that the environment console is running correctly, open a browser and navigate to the IP address and port (8000) of the console. To determine the IP address and port refer to the **`PUBLISHED IP:PORT`** portion of the Kitematic interface within the  **`Hostname/Ports`** sub-tab of **`Settings`** (see [Configure Container Ports](#configure-container-ports) section above).
 
-[ ![](images/console-login.png) ](images/console-login.png)
+[ ![](images/console.png) ](images/console.png)
 
 The browser should display the management console as shown above. See the [Management Console Documentation](Console-Overview) for more information on using the console (including login information).

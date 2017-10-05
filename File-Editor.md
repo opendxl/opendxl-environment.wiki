@@ -2,11 +2,11 @@ This page walks through some of the features of the OpenDXL Environment Console'
 
 [ ![](images/fileeditor.png)](images/fileeditor.png)
 
-The following table details how to perform cut, copy, and paste commands in the editor:
+The following table details how to perform cut, copy, paste, and undo commands in the editor:
 
-| Operating System | Cut | Copy | Paste |
-|------------------|-----|------|-------|
-| Windows | **`CTRL+X`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`SHIFT+DELETE`** | **`CTRL+INSERT`** | **`SHIFT+INSERT`** |
+| Operating System | Cut | Copy | Paste | Undo |
+|------------------|-----|------|-------|------|
+| Windows | **`CTRL+X`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`SHIFT+DELETE`** | **`CTRL+INSERT`** | **`SHIFT+INSERT`** | |
 
 As highlighted in the screen shot above, the `opendxl` directory that was created during the installation process is mapped to `/opendxl` within the container.
 

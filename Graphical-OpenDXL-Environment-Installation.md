@@ -1,23 +1,19 @@
-This page walks through the steps necessary to install the OpenDXL Broker using the Docker Kitematic Graphical User Interface. 
+This page walks through the steps necessary to install the OpenDXL Environment using the Docker Kitematic Graphical User Interface. 
 
-## Create OpenDXL Directory Stucture
+## Create OpenDXL Root Directory
 
-Prior to installing the OpenDXL Broker, create a directory structure to contain the broker's configuration and log files. 
+Prior to installing the OpenDXL Environment, create a root "opendxl" directory. This root directory will be common across OpenDXL application and clients. 
 
-It is highly recommended that a root "opendxl" directory is created. This root directory will be common across the OpenDXL Broker, applications, and clients. Within the root "opendxl" directory, create a "opendxl-broker" directory which will contain the configuration and log files for the broker. 
-
-[ ![](images/kitematic-install-0.png) ](images/kitematic-install-0.png)
+[ ![](images/createopendxldir.png) ](images/createopendxldir.png)
 
 The structure should appear as follows:
 
 ```
 opendxl\ 
-    opendxl-broker\
 ```
-
 > ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **NOTE:** If you are using [Docker Toolbox for Windows](https://www.docker.com/products/docker-toolbox), this structure must be created under the current user's directory within the Windows "Users" directory.
 >
-> For example: `C:\Users\myuser\opendxl\openxl-broker`
+> For example: `C:\Users\myuser\opendxl`
 
 ## Create Docker Container
 

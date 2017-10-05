@@ -25,3 +25,7 @@ cd /opendxl
 ```
 
 [ ![](images/tut2.png)](images/tut2.png)
+
+### Clone OpenDXL Python Client GitHub Repository
+
+In this step, a local clone of the OpenDXL Python Client GitHub repository will be created. This repository contains the examples that will be run in the subsequent steps of this tutorial.

@@ -5,3 +5,7 @@ This page walks through some of the features of the OpenDXL Environment Console'
 As highlighted in the screen shot above, the `opendxl` directory that was created during the installation process is mapped to `/opendxl` within the container.
 
 Clicking on individual rows in the file manager will select them, while double clicking on a directory will descend into it, displaying its contents.
+
+> Multiple selection is also supported in the file manager.<br><br>
+> **`SHIFT`** can be used to select a consecutive set of files and folders. <br>
+> **`CONTROL`** on Windows and **`COMMAND`** on Mac can be used to select multiple files anywhere in the file list (not necessarily next to each other).

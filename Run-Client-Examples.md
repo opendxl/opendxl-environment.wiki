@@ -1,6 +1,6 @@
 This tutorial will walk through the steps required to run the [OpenDXL Python Client](https://github.com/opendxl/opendxl-client-python) examples within the OpenDXL Environment.
 
-## Prerequisites
+### Prerequisites
 
 * The OpenDXL Environment has been [installed](Installation) and is running.
 * The [OpenDXL Environment Console](Console-Overview) is accessible.
@@ -8,7 +8,7 @@ This tutorial will walk through the steps required to run the [OpenDXL Python Cl
   * [OpenDXL Broker](https://github.com/opendxl/opendxl-broker)
   * ePO-Managed DXL Fabric with DXL Brokers and DXL ePO Extensions (4.0 or later)
 
-## Connect to Environment Console
+### Connect to Environment Console
 
 The first step is to connect to the OpenDXL Environment Console as shown below.
 

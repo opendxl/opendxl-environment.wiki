@@ -52,7 +52,7 @@ e5f3253680ea2f55e28a11bba386e268d7b3529d99c8bf2a200d849fcc31b867
 
 ## Validate installation
 
-At this point, the OpenDXL Broker container should be running. To validate that broker is running successfully, execute the Docker `ps` command (list containers command).
+At this point, the OpenDXL Environment container should be running. To validate that it is running successfully, execute the Docker `ps` command (list containers command).
 
 ### Execute List Containers Command
 
@@ -65,8 +65,8 @@ Use the following command to list that status of the currently running container
 The output of the list containers command should look similar to the following:
 
 ```
-CONTAINER ID        IMAGE                    COMMAND                  CREATED             STATUS              PORTS                                            NAMES
-fa3ecb784506        opendxl/opendxl-broker   "/dxlbroker/startu..."   2 minutes ago       Up 2 minutes        0.0.0.0:8443->8443/tcp, 0.0.0.0:8883->8883/tcp   opendxl-broker
+CONTAINER ID        IMAGE                         COMMAND                  CREATED              STATUS              PORTS                                            NAMES
+c2b26ba4ba52        opendxl/opendxl-environment   "cloudcmd"               About a minute ago   Up About a minute   0.0.0.0:8000->8000/tcp                           opendxl-environment
 ```
 
 Ensure that the container named "opendxl-broker" (the name specified when creating the container) has a status of running (up).

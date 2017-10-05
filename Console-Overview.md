@@ -1,1 +1,1 @@
-test
+The OpenDXL Environment's Web Console contains a file manager, file editor, and terminal for executing commands within the environment. 

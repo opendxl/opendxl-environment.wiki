@@ -8,7 +8,7 @@
   * [Command Line](Command-Line-OpenDXL-Environment-Installation)
 * [[FAQ]]
 
-**Environment Web Console**
+**Web Console**
 
 * [Overview](Console-Overview)
 * [[File Manager]]

@@ -4,3 +4,5 @@ This tutorial will walk through the steps required to run the [OpenDXL Python Cl
 
 * The OpenDXL Environment has been [installed](Installation) and is running.
 * The [OpenDXL Environment Console](Console-Overview) is accessible.
+* One of the following DXL fabrics is available:
+  * [OpenDXL Broker]()

@@ -18,4 +18,4 @@ The following table describes the action buttons that reside across the bottom o
 |[[images/helpbutton.png]]| Help | Displays the Cloud Commander Help page. |
 | [[images/renamebutton.png]] | Rename | Displays a dialog that allows for the last selected file/folder to be renamed. |
 | [[images/viewbutton.png]] | View | Displays viewer with the contents of the last selected file/folder. If the selected item is a folder, details about its contents are displayed. |
-| | Edit | Displays editor with the contents of the last selected file/folder. If the selected item is a folder, details about its contents are displayed.<br><br>See the [File Editor](File-Editor) page for detailed information regarding the file editor. |
+| | Edit | Displays editor with the contents of the last selected file/folder. If the selected item is a folder, details about its contents are displayed.<br><br>See the [File Editor page](File-Editor) page for detailed information regarding the file editor. |

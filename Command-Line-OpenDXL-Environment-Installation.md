@@ -11,6 +11,9 @@ The structure should appear as follows:
 ```
 opendxl\ 
 ```
+> ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **NOTE:** If you are using [Docker Toolbox for Windows](https://www.docker.com/products/docker-toolbox), this structure must be created under the current user's directory within the Windows "Users" directory.
+>
+> For example: `C:\Users\myuser\opendxl`
 
 ## Create Docker Container
 

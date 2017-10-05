@@ -24,7 +24,7 @@ The next step is to execute the Docker `run` command to create the OpenDXL Envir
 The structure of the Docker `run` command line is as follows:
 
 ``
-docker run -d --name <container-name> -p <environment-console-port>:8000 -v <opendxl-root-dir>:/dxlenvironment&#x2011;volume opendxl/opendxl-environment
+docker run -d --name <container-name> -p <environment-console-port>:8000 -v <opendxl-root-dir>:/dxlenvironment-volume opendxl/opendxl-environment
 ``
 
 The parameters are as follows:

@@ -9,3 +9,10 @@ Clicking on individual rows in the file manager will select them, while double c
 > Multiple selection is also supported in the file manager.<br><br>
 > **`SHIFT`** can be used to select a consecutive set of files and folders. <br>
 > **`CONTROL`** on Windows and **`COMMAND`** on Mac can be used to select multiple files anywhere in the file list (not necessarily next to each other).
+
+The following table describes the action buttons that reside across the bottom of the file manager interface:
+
+
+|Button|Description|
+|------|-----------|
+|  sdf | sdfsdf |

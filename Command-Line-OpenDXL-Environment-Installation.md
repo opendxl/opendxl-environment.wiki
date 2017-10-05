@@ -47,7 +47,7 @@ docker run -d --name opendxl-environment -p 8000:8000 -v /c/Users/myuser/opendxl
 If the command is successful, the output should appear similar to the following:
 
 `
-d4a5fe7b2f33376d27ed0bbc576a7d06781580331605e3430dced2d84ce95143
+e5f3253680ea2f55e28a11bba386e268d7b3529d99c8bf2a200d849fcc31b867
 `
 
 ## Validate installation

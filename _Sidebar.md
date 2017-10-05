@@ -8,7 +8,7 @@
   * [Command Line](Command-Line-OpenDXL-Environment-Installation)
 * [[FAQ]]
 
-** Tutorials **
+**Tutorials**
 
 * [[Run OpenDXL Client Examples]]
 

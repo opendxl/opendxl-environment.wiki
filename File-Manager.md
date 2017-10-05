@@ -27,6 +27,6 @@ The following table describes the action buttons that reside across the bottom o
 
 ### Context Menu
 
-The context menu displays actions that can be performed on the selected files/folders. Some of these actions duplicate functionality already available via the button on the bottom of the interface (view, edit, delete, etc.) while others are additional (cut, copy, paste, etc.).
+The context menu displays actions that can be performed on the selected files/folders. Some of these actions duplicate functionality already available via the buttons on the bottom of the interface (view, edit, delete, etc.) while others are uniquely available via this menu (cut, copy, paste, etc.).
 
 [[images/contextmenu.png]] 

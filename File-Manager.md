@@ -22,7 +22,7 @@ The following table describes the action buttons that reside across the bottom o
 | [[images/newdirectorybutton.png]] | New Directory | Displays a dialog prompt used to create a new directory.  |
 | [[images/deletebutton.png]] | Delete | Deletes the currently selected files/folders. |
 | [[images/menubutton.png]] | Menu | Displays a context-sensitive pop-up menu for the selected files/folders.<br><br>See [Context Menu](#context-menu) for more information. |
-| [[images/settingsbutton.png]] | Settings | Displays a settings dialog for the Web Console. |
+| [[images/settingsbutton.png]] | Settings | Displays the Cloud Commander settings dialog. |
 | [[images/terminalbutton.png]] | Terminal | Opens the command line terminal.<br><br>See the [Terminal page](Terminal) for detailed information regarding the terminal. | |
 
 ### Context Menu

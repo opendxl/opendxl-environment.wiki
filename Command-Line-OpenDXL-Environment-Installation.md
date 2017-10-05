@@ -83,7 +83,7 @@ The output should appear similar to the following:
 
 `192.168.99.100`
 
-[ ![](images/console-login.png) ](images/console-login.png)
+[ ![](images/console.png) ](images/console.png)
 
 The browser should display the environment console as shown above. See the [Environment Console Documentation](Console-Overview) for more information on using the console.
 

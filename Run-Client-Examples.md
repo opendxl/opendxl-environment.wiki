@@ -2,3 +2,4 @@ This tutorial will walk through the steps required to run the [OpenDXL Python Cl
 
 ## Prerequisites
 
+* The OpenDXL Environment has been [installed]() and is running.

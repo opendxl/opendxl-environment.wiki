@@ -69,7 +69,7 @@ CONTAINER ID        IMAGE                         COMMAND                  CREAT
 c2b26ba4ba52        opendxl/opendxl-environment   "cloudcmd"               About a minute ago   Up About a minute   0.0.0.0:8000->8000/tcp                           opendxl-environment
 ```
 
-Ensure that the container named "opendxl-broker" (the name specified when creating the container) has a status of running (up).
+Ensure that the container named "opendxl-environment" (the name specified when creating the container) has a status of running (up).
 
 ## Validate Logging and Configuration Files
 

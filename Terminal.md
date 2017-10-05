@@ -2,6 +2,8 @@ This page walks through some of the features of the OpenDXL Environment Console'
 
 [ ![](images/terminal.png)](images/terminal.png)
 
+The terminal allows access to a **`bash`** shell for the purpose of executing commands and managing files within the OpenDXL environment.
+
 The following table details how to perform cut, copy, paste, and undo commands in the editor:
 
 | Operating System | Cut | Copy | Paste | Undo |

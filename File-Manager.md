@@ -16,4 +16,4 @@ The following table describes the action buttons that reside across the bottom o
 |Button|Name|Description|
 |------|----|-----------|
 | [[images/helpbutton.png]] | Help | Displays the Cloud Commander Help page. |
-| [[images/renamebutton.png]] | Help | Displays a dialog that allows for the last selected file/folder to be renamed. |
+| [[images/renamebutton.png]] | Rename | Displays a dialog that allows for the last selected file/folder to be renamed. |

@@ -6,7 +6,7 @@ The terminal allows access to a **`bash`** shell for the purpose of executing co
 
 ### Root OpenDXL Directory
 
-The directory **`/opendxl`** maps to the **`VOLUME`** location that was specified when the container was created (see ).
+The directory **`/opendxl`** maps to the **`VOLUME`** location that was specified when the container was created (see [Configure Volume](Graphical-OpenDXL-Environment-Installation#configure-volume) for more details).
 
 ### Cut, Copy and Paste Operations
 

@@ -10,7 +10,7 @@ The directory **`/opendxl`** maps to the **`VOLUME`** location that was specifie
 
 ### Cut, Copy and Paste Operations
 
-The following table details how to perform cut, copy, paste, and undo commands in the editor:
+The following table details how to perform cut, copy, and paste operations in the terminal:
 
 | Operating System | Cut | Copy | Paste |
 |------------------|-----|------|-------|

@@ -24,3 +24,10 @@ The following table describes the action buttons that reside across the bottom o
 | [[images/menubutton.png]] | Menu |  |
 | [[images/settingsbutton.png]] | Settings |  |
 | [[images/terminalbutton.png]] | Terminal |  |
+
+
+### Context Menu
+
+Blah blah blah
+
+[[images/contextmenu.png]] 

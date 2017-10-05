@@ -4,6 +4,12 @@ This page walks through some of the features of the OpenDXL Environment Console'
 
 The terminal allows access to a **`bash`** shell for the purpose of executing commands and managing files within the OpenDXL environment.
 
+### Root OpenDXL Directory
+
+The directory **`/opendxl`** maps to the **`VOLUME`** location that was specified when the container was created (see ).
+
+### Cut, Copy and Paste Operations
+
 The following table details how to perform cut, copy, paste, and undo commands in the editor:
 
 | Operating System | Cut | Copy | Paste | Undo |

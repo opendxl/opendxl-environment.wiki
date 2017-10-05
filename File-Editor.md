@@ -15,4 +15,4 @@ Right-clicking in the editor will display the following context menu. The contex
 
 [[images/fileeditorcontextmenu.png]] 
 
-> **NOTE**: Currently, the context menu's cut, copy, and pasted operations are not reliable. It is recommended that the keyboard shortcuts be used instead.
+> **NOTE**: Currently, the context menu's **`Cut`**, **`Copy`**, and **`Paste`** operations do not work reliably. It is recommended that the keyboard shortcuts listed above be used instead.

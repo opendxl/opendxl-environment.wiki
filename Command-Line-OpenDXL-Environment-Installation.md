@@ -85,6 +85,6 @@ The output should appear similar to the following:
 
 [ ![](images/console-login.png) ](images/console-login.png)
 
-The browser should display the environment console as shown above. See the [Management Console Documentation](Console-Overview) for more information on using the console (including login information).
+The browser should display the environment console as shown above. See the [Environment Console Documentation](Console-Overview) for more information on using the console.
 
 

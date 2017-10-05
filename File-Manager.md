@@ -21,7 +21,7 @@ The following table describes the action buttons that reside across the bottom o
 | [[images/editbutton.png]] | Edit | Displays editor with the contents of the last selected file/folder. If the selected item is a folder, details about its contents are displayed.<br><br>See the [File Editor page](File-Editor) page for detailed information regarding the file editor. |
 | [[images/newdirectorybutton.png]] | New Directory | Displays a dialog prompt used to create a new directory.  |
 | [[images/deletebutton.png]] | Delete | Deletes the currently selected files/folders. |
-| [[images/menubutton.png]] | Menu | Displays the context-sensitive pop-up menu for the selected files/folders.<br><br>See [Context Menu](#context-menu) for more information. |
+| [[images/menubutton.png]] | Menu | Displays a context-sensitive pop-up menu for the selected files/folders.<br><br>See [Context Menu](#context-menu) for more information. |
 | [[images/settingsbutton.png]] | Settings |  |
 | [[images/terminalbutton.png]] | Terminal |  |
 

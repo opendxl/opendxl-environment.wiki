@@ -13,6 +13,6 @@
 * [Overview](Console-Overview)
 * [[File Manager]]
 * [[File Editor]]
-* [[Shell]]
+* [[Terminal]]
 
 

@@ -13,9 +13,9 @@ Clicking on individual rows in the file manager will select them, while double c
 The following table describes the action buttons that reside across the bottom of the file manager interface:
 
 
-|Button|Name|Description|
+|&nbsp;&nbsp;&nbsp;&nbsp;Button&nbsp;&nbsp;&nbsp;&nbsp;|Name|Description|
 |------|----|-----------|
-|&nbsp; [[images/helpbutton.png]]  &nbsp;| Help | Displays the Cloud Commander Help page. |
+|[[images/helpbutton.png]]| Help | Displays the Cloud Commander Help page. |
 | [[images/renamebutton.png]] | Rename | Displays a dialog that allows for the last selected file/folder to be renamed. |
 | [[images/viewbutton.png]] | View | Displays viewer with the contents of the last selected file/folder. If the selected item is a folder, details about its contents are displayed. |
 | | Edit | Displays editor with the contents of the last selected file/folder. If the selected item is a folder, details about its contents are displayed. |

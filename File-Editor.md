@@ -1,4 +1,4 @@
-This page walks through some of the features of the OpenDXL Environment Console's File Manager. 
+This page walks through some of the features of the OpenDXL Environment Console's File Editor. 
 
 [ ![](images/fileeditor.png)](images/fileeditor.png)
 

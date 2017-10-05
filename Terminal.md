@@ -21,7 +21,7 @@ The following table details how to perform copy and paste operations in the term
 
 The OpenDXL Environment defines the explicit host name **`dockerhost`** that resolves to the host that is running the OpenDXL Environment container. 
 
-This is especially for accessing the services that are exposed by other Docker containers on the same host. For example, this host name could be used to resolve to an OpenDXL Broker that is running on the same host. A common use case for this would be for provisioning the configuration of an OpenDXL Client.
+This is especially useful for accessing the services that are exposed by other Docker containers on the same host. For example, this host name could be used to resolve to an OpenDXL Broker that is running on the same host. A common use case for this would be for provisioning the configuration of an OpenDXL Client.
 
 
 

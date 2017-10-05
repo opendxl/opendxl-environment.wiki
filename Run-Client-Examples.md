@@ -31,3 +31,11 @@ The output should appear as follows:
 ### Clone OpenDXL Python Client GitHub Repository
 
 In this step, a local clone of the [OpenDXL Python Client](https://github.com/opendxl/opendxl-client-python) GitHub repository will be created. This repository contains the examples that will be run in the subsequent steps of this tutorial.
+
+To clone the repository execute the following command:
+
+```
+
+```
+
+[ ![](images/tut3.png)](images/tut3.png)

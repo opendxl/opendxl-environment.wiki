@@ -15,4 +15,4 @@ The following table describes the action buttons that reside across the bottom o
 
 |Button|Description|
 |------|-----------|
-| [images/helpbutton.png] | sdfsdf |
+| [[images/helpbutton.png]] | sdfsdf |

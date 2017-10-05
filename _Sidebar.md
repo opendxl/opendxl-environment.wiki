@@ -10,7 +10,7 @@
 
 **Tutorials**
 
-* [[Run OpenDXL Client Examples]]
+* [[OpenDXL Client Examples]]
 
 **Web Console**
 

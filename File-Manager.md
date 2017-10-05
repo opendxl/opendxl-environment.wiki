@@ -3,3 +3,5 @@ This page walks through some of the features of the OpenDXL Environment Console'
 [ ![](images/filemanager.png) ](images/filemanager.png)
 
 As highlighted in the screen shot above, the `opendxl` directory that was created during the installation process is mapped to `/opendxl` within the container.
+
+Clicking on individual rows in the file manager will select them, while double clicking on a directory will descend into it, displaying its contents.

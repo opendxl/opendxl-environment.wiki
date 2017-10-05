@@ -12,3 +12,4 @@ This tutorial will walk through the steps required to run the [OpenDXL Python Cl
 
 The first step is to connect to the OpenDXL Environment Console as shown below.
 
+[ ![](images/tut1.png)](images/tut1.png)

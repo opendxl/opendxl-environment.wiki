@@ -19,7 +19,7 @@ opendxl\
 
 The next step is to pull the OpenDXL Environment Docker image from Docker Hub and create a local container. 
 
-[ ![](images/kitematic-install-1.png) ](images/kitematic-install-1.png)
+[ ![](images/kitematic1.png) ](images/kitematic1.png)
 
 Type "opendxl-broker" in the search field as shown above. If the search field is not currently being displayed, click the **`+ NEW`** button in the upper-left corner of the interface and then type in the search string.
 

@@ -4,7 +4,7 @@ This page walks through the steps necessary to install the OpenDXL Environment u
 
 Prior to installing the OpenDXL Environment, create a root "opendxl" directory. This root directory will be common across OpenDXL application and clients. 
 
-[ ![](images/createopendir.png) ](images/createopendir.png)
+[ ![](images/createopendxldir.png) ](images/createopendxldir.png)
 
 The structure should appear as follows:
 

@@ -9,7 +9,7 @@
 * [[Configuration and Logging]]
 * [[FAQ]]
 
-**Environment Web Interface**
+**Environment Web Console**
 
 * [Overview](Console-Overview)
 * [[Login Page]]

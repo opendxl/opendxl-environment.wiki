@@ -6,4 +6,4 @@ This tutorial will walk through the steps required to run the [OpenDXL Python Cl
 * The [OpenDXL Environment Console](Console-Overview) is accessible.
 * One of the following is available for connecting to:
   * [OpenDXL Broker](https://github.com/opendxl/opendxl-broker)
-  * ePO-Managed DXL Fabric 
+  * ePO-Managed DXL Fabric with DXL Brokers (4.0 or later) and DXL Extensions (4.0 or later)

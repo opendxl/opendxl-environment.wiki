@@ -12,8 +12,8 @@ The directory **`/opendxl`** maps to the **`VOLUME`** location that was specifie
 
 The following table details how to perform cut, copy, and paste operations in the terminal:
 
-| Operating System | Cut | Copy | Paste |
-|------------------|-----|------|-------|
-| Windows | **`CTRL+X`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`SHIFT+DELETE`** | **`CTRL+C`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`CTRL+INSERT`** | **`CTRL+V`**<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>**`SHIFT+INSERT`** |
-| Mac | **`COMMAND+X`**| **`COMMAND+C`** | **`COMMAND+V`** |
+| Operating System | Copy | Paste |
+|------------------|------|-------|
+| Windows | **`CTRL+INSERT`** | **`SHIFT+INSERT`** |
+| Mac | **`COMMAND+C`** | **`COMMAND+V`** |
 

@@ -1,6 +1,12 @@
-This page walks through some of the features of the OpenDXL Environment Console's File Editor. 
+This page walks through some of the features of the OpenDXL Environment Console's File Editor.
 
 [ ![](images/fileeditor.png)](images/fileeditor.png)
+
+The following table details how to perform cut, copy, and paste commands in the editor:
+
+| Operating System | Cut | Copy | Paste |
+|------------------|-----|------|-------|
+| Windows | **`SHIFT+DELETE`** | | |
 
 As highlighted in the screen shot above, the `opendxl` directory that was created during the installation process is mapped to `/opendxl` within the container.
 

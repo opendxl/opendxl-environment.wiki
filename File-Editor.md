@@ -14,3 +14,5 @@ The following table details how to perform cut, copy, paste, and undo commands i
 Right-clicking in the editor will display the following context menu. The context menu includes several editor operations including **`Save`** along with their associated keyboard shortcuts.
 
 [[images/fileeditorcontextmenu.png]] 
+
+> **NOTE**: Currently, the context menu's cut, copy, and pasted operations are not reliable. It is recommended that the keyboard shortcuts be used instead.

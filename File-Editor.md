@@ -6,7 +6,7 @@ The following table details how to perform cut, copy, and paste commands in the 
 
 | Operating System | Cut | Copy | Paste |
 |------------------|-----|------|-------|
-| Windows | **`SHIFT+DELETE`** | **`CTRL+INSERT`** | **`SHIFT+INSERT`** |
+| Windows | **`CTRL+X`**<br>or<br>**`SHIFT+DELETE`** | **`CTRL+INSERT`** | **`SHIFT+INSERT`** |
 
 As highlighted in the screen shot above, the `opendxl` directory that was created during the installation process is mapped to `/opendxl` within the container.
 

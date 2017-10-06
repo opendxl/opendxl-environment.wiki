@@ -63,7 +63,7 @@ python -m dxlclient provisionconfig <client-config-dir> <provision-server> <cert
 
 The parameters are as follows:
 
-| Name  | nbsp;nbsp;nbsp;nbsp;nbsp;nbsp;nbsp;nbsp;Value&nbsp;nbsp;nbsp;nbsp;nbsp;nbsp;nbsp;nbsp; | Description |
+| Name  | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Value&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
 |-------|-------|-------------|
 | client&#x2011;config&#x2011;dir | `opendxl-client-python/examples` | The directory to contain the results of the provisioning operation. The generated files include the client's certificate and related private key along with information about the broker(s) to connect to. |
 | provision&#x2011;server | `dockerhost` for OpenDXL Broker<br><br>or<br><br>ePO IP or Host name for ePO-managed DXL environments. | The server that will be used to provision the client.<br><br>For an OpenDXL Broker, this will be the broker itself. However, since the broker is most likely running within the same Docker host as the OpenDXL Environment, the host name `dockerhost` should be specified (See [Docker hostname resolution](Terminal#docker-hostname-resolution) for more information).<br><br>For ePO-managed environments, this will be the host name/IP address of ePO. |

@@ -57,5 +57,7 @@ The next step is to provision the OpenDXL client that will be used to run the ex
 
 The command to perform provisioning of the client has the following format:
 
-
+```
+python -m dxlclient provisionconfig <client-config-dir> <provision-server> <cert-common-name>
+```
 

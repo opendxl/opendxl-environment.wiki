@@ -71,7 +71,7 @@ The parameters are as follows:
  
 > **NOTE:** If a non-standard port (not 8443) is being used for ePO or the management interface of the OpenDXL Broker, an additional "port" argument must be specified.<br><br>For example **`-t 443`** could be specified as part of the provision command to connect to the provisioning server on port `443`.
 
-Execute the following command to provision the client. This particular command assumes the client is being provisioned for use with an OpenDXL Broker container that is running on the same host. If ePO is the target for the client provisioning, change `dockerhost` to reflect the IP address or host name of the ePO server.
+Execute the following command to provision the client. The command below assumes the client is being provisioned for use with an OpenDXL Broker container that is running on the same host. If ePO is the target for the client provisioning, change `dockerhost` to reflect the IP address or host name of the ePO server.
 
 ```
 python -m dxlclient provisionconfig opendxl-client-python/examples dockerhost client-examples-cert

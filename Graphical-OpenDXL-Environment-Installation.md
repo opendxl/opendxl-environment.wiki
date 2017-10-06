@@ -37,7 +37,7 @@ In this step, the container will be edited to have a specific port assigned from
 
 Next, click on the **`Hostname/Ports`** sub-tab within the container's settings as shown above. The ports that are exposed from the container are listed along with the currently mapped IP address and port from the host system. Click on the port for the host and switch its values to match the container port value (8000) as shown above.
 
-After the port has been updated, click the **`Save`** button to persist the changes.
+After the port has been updated, click the **`Save`** button to persist the change.
 
 ## Configure Volume
 

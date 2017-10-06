@@ -61,3 +61,9 @@ The command to perform provisioning of the client has the following format:
 python -m dxlclient provisionconfig <client-config-dir> <provision-server> <cert-common-name>
 ```
 
+| Name  | Recommended | Description |
+|-------|-------------|-------------|
+| container&#x2011;name | opendxl&#x2011;environment | The name to associate with the OpenDXL Environment container that is being created. |
+| host&#x2011;console&#x2011;port | 8000 | The port used to access the OpenDXL Environment Console via the host system. |
+| opendxl&#x2011;root&#x2011;dir | The folder created [previously](#create-opendxl-root-directory). | The OpenDXL root directory that will contain OpenDXL applications and clients.<br><br>![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **NOTE:** Windows paths must be transformed when being passed via the `VOLUME` (`-v`) argument.<br><br>Back slashes must be changed to forward slashes. The drive letter and colon should be changed from "`<drive-letter>:`" to "`/<drive-letter-lowercase>/`".<br><br>For example: `/c/Users/myuser/opendxl` |
+

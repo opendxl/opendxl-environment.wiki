@@ -53,4 +53,9 @@ The output should appear as follows:
 
 ### Provision Client for Examples
 
-The next step is to provision the OpenDXL client that will be used to run the examples that are included in the previously cloned OpenDXL Python Client GitHub repository. 
+The next step is to provision the OpenDXL client that will be used to run the examples that are included with the cloned OpenDXL Python Client repository. The OpenDXL Client that is included as part of the OpenDXL Environment will be used to provision the client.
+
+The command to perform provisioning of the client has the following format:
+
+
+

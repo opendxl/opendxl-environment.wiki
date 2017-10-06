@@ -2,7 +2,7 @@ This page walks through the steps necessary to install the OpenDXL Environment u
 
 ## Install Docker (Required)
 
-The first step is to install Docker. 
+The first step is to install [Docker](https://www.docker.com/). 
 
 The following table provides links to install Docker on a variety of operating systems.
 

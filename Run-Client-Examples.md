@@ -83,3 +83,6 @@ The output should appear as follows:
 
 [ ![](images/tut4.png)](images/tut4.png)
 
+### Run the Events Example
+
+In this step, the OpenDXL Client "[Basic Events](https://github.com/opendxl/opendxl-client-python/wiki/Basic-Events-Example)" example will be executed. 

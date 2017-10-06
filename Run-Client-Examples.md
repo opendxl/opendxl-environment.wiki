@@ -81,5 +81,5 @@ When prompted, provide credentials for the OpenDXL Broker Management Console or 
 
 The output should appear as follows:
 
-
+[ ![](images/tut4.png)](images/tut4.png)
 

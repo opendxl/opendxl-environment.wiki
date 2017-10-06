@@ -95,4 +95,6 @@ git clone https://github.com/opendxl/opendxl-client-python.git
 
 The output should appear as follows:
 
+[ ![](images/tut5.png)](images/tut5.png)
 
+[ ![](images/tut6.png)](images/tut6.png)

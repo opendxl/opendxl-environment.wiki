@@ -86,3 +86,13 @@ The output should appear as follows:
 ### Run the Events Example
 
 In this step, the OpenDXL Client "[Basic Events Example](https://github.com/opendxl/opendxl-client-python/wiki/Basic-Events-Example)" will be executed. 
+
+To run the example, execute the following command:
+
+```
+git clone https://github.com/opendxl/opendxl-client-python.git
+```
+
+The output should appear as follows:
+
+

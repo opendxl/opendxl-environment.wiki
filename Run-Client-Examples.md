@@ -90,7 +90,7 @@ In this step, the OpenDXL Client "[Basic Events Example](https://github.com/open
 To run the example, execute the following command:
 
 ```
-git clone https://github.com/opendxl/opendxl-client-python.git
+python opendxl-client-python/examples/basic/event_example.py
 ```
 
 The output should appear as follows:

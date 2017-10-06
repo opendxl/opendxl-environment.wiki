@@ -52,3 +52,5 @@ The output should appear as follows:
 [ ![](images/tut3.png)](images/tut3.png)
 
 ### Provision Client for Examples
+
+The next step is to provision the OpenDXL client that will be used to run the examples that are included in the previously cloned OpenDXL Python Client GitHub repository. 

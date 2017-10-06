@@ -17,7 +17,7 @@ The following table details how to perform copy and paste operations in the term
 | Windows | **`CTRL+INSERT`** | **`SHIFT+INSERT`** |
 | Mac | **`COMMAND+C`** | **`COMMAND+V`** |
 
-### Docker Host name Resolution
+### Docker Hostname Resolution
 
 The OpenDXL Environment defines the explicit host name **`dockerhost`** that resolves to the host that is running the OpenDXL Environment container. 
 

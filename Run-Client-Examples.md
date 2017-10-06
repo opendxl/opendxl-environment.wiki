@@ -65,7 +65,7 @@ The parameters are as follows:
 
 | Name  | Value | Description |
 |-------|-------|-------------|
-| client&#x2011;config&#x2011;dir |  | The directory to contain the results of the provisioning operation. This directory will include the certificate and related private key, information about the broker(s) to connect to, etc. |
+| client&#x2011;config&#x2011;dir | `opendxl-client-python/examples` | The directory to contain the results of the provisioning operation. This directory will include the certificate and related private key, information about the broker(s) to connect to, etc. |
 | host&#x2011;console&#x2011;port | 8000 | The port used to access the OpenDXL Environment Console via the host system. |
 | opendxl&#x2011;root&#x2011;dir | The folder created [previously](#create-opendxl-root-directory). | The OpenDXL root directory that will contain OpenDXL applications and clients.<br><br>![#f03c15](https://placehold.it/15/f03c15/000000?text=+) **NOTE:** Windows paths must be transformed when being passed via the `VOLUME` (`-v`) argument.<br><br>Back slashes must be changed to forward slashes. The drive letter and colon should be changed from "`<drive-letter>:`" to "`/<drive-letter-lowercase>/`".<br><br>For example: `/c/Users/myuser/opendxl` |
 

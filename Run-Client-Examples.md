@@ -85,4 +85,4 @@ The output should appear as follows:
 
 ### Run the Events Example
 
-In this step, the OpenDXL Client "[Basic Events](https://github.com/opendxl/opendxl-client-python/wiki/Basic-Events-Example)" example will be executed. 
+In this step, the OpenDXL Client "[Basic Events Example](https://github.com/opendxl/opendxl-client-python/wiki/Basic-Events-Example)" will be executed. 

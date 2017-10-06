@@ -77,7 +77,7 @@ Execute the following command to provision the client. This particular command a
 python -m dxlclient provisionconfig opendxl-client-python/examples dockerhost client-examples-cert
 ```
 
-When prompted, provide credentials for the OpenDXL Broker or ePO.
+When prompted, provide credentials for the OpenDXL Broker Management Console or ePO (the ePO user must be an administrator).
 
 The output should appear as follows:
 

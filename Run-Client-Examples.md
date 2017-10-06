@@ -66,4 +66,4 @@ The parameters are as follows:
 | Name  | Value | Description |
 |-------|-------|-------------|
 | client&#x2011;config&#x2011;dir | `opendxl-client-python/examples` | The directory to contain the results of the provisioning operation. This directory will include the certificate and related private key, information about the broker(s) to connect to, etc. |
-| provision&#x2011;server | 8000 | The server that will be used to provision the client. For an OpenDXL Broker, this will be the broker itself. For ePO-managed environments, this will be the host name/IP address of ePO. |
+| provision&#x2011;server | 8000 | The server that will be used to provision the client.<br><br>For an OpenDXL Broker, this will be the broker itself.<br><br>For ePO-managed environments, this will be the host name/IP address of ePO. |

@@ -65,5 +65,5 @@ The parameters are as follows:
 
 | Name  | Value | Description |
 |-------|-------|-------------|
-| client&#x2011;config&#x2011;dir | `opendxl-client-python/examples` | The directory to contain the results of the provisioning operation. This directory will include the certificate and related private key, information about the broker(s) to connect to, etc. |
+| client&#x2011;config&#x2011;dir | `opendxl-client-python/examples` | The directory to contain the results of the provisioning operation. The generated files include the certificate and related private key along with information about the broker(s) to connect to. |
 | provision&#x2011;server | 8000 | The server that will be used to provision the client.<br><br>For an OpenDXL Broker, this will be the broker itself. However, since the broker is most likely running within the same Docker host as the OpenDXL Environment, the host name `dockerhost` should be specified (See [Docker host name](Terminal#docker-host-name-resolution) for more information).<br><br>For ePO-managed environments, this will be the host name/IP address of ePO. |

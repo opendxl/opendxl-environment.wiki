@@ -55,7 +55,7 @@ The output should appear as follows:
 
 The next step is to provision the OpenDXL client that will be used to run the examples that are included with the cloned OpenDXL Python Client repository. The OpenDXL Client that is included as part of the OpenDXL Environment will be used to provision the client.
 
-The command to perform provisioning of the client has the following format:
+The command to perform provisioning of the client has the following structure:
 
 ```
 python -m dxlclient provisionconfig <client-config-dir> <provision-server> <cert-common-name>

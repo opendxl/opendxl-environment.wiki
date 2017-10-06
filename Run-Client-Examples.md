@@ -77,4 +77,7 @@ Execute the following command to provision the client. This particular command a
 python -m dxlclient provisionconfig opendxl-client-python/examples dockerhost client-examples-cert
 ```
 
+The output should appear as follows:
+
+
 

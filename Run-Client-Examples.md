@@ -21,7 +21,7 @@ Throughout this tutorial commands will be pasted into the OpenDXL Environment te
 
 The first step is to connect to the OpenDXL Environment Console as shown below.
 
-[ ![](images/tut1.png)](images/tut1.png)
+<a href="images/tut1.png"><img src="images/tut1.png" alt="" width="700px" height="497px"></a>
 
 Next, click on the **`Terminal`** button as shown above to display a [terminal](Terminal) for the environment.
 
@@ -35,7 +35,7 @@ cd /opendxl
 
 The output should appear as follows:
 
-[ ![](images/tut2.png)](images/tut2.png)
+<a href="images/tut2.png"><img src="images/tut2.png" alt="" width="700px" height="567"></a>
 
 ### Clone OpenDXL Python Client GitHub Repository
 
@@ -49,7 +49,7 @@ git clone https://github.com/opendxl/opendxl-client-python.git
 
 The output should appear as follows:
 
-[ ![](images/tut3.png)](images/tut3.png)
+<a href="images/tut3.png"><img src="images/tut3.png" alt="" width="700px" height="567"></a>
 
 ### Provision Client for Examples
 
@@ -81,7 +81,7 @@ When prompted, provide credentials for the OpenDXL Broker Management Console or 
 
 The output should appear as follows:
 
-[ ![](images/tut4.png)](images/tut4.png)
+<a href="images/tut4.png"><img src="images/tut4.png" alt="" width="700px" height="566"></a>
 
 ### Run the Events Example
 
@@ -95,6 +95,6 @@ python opendxl-client-python/examples/basic/event_example.py
 
 The output should appear as follows:
 
-[ ![](images/tut5.png)](images/tut5.png)
+<a href="images/tut5.png"><img src="images/tut5.png" alt="" width="700px" height="566"></a>
 
-[ ![](images/tut6.png)](images/tut6.png)
+<a href="images/tut6.png"><img src="images/tut6.png" alt="" width="700px" height="566"></a>

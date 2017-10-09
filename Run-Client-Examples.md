@@ -35,7 +35,7 @@ cd /opendxl
 
 The output should appear as follows:
 
-<a href="images/tut2.png"><img src="images/tut2.png" alt="" width="700px" height="567"></a>
+<a href="images/tut2.png"><img src="images/tut2.png" alt="" width="700px" height="567px"></a>
 
 ### Clone OpenDXL Python Client GitHub Repository
 
@@ -49,7 +49,7 @@ git clone https://github.com/opendxl/opendxl-client-python.git
 
 The output should appear as follows:
 
-<a href="images/tut3.png"><img src="images/tut3.png" alt="" width="700px" height="567"></a>
+<a href="images/tut3.png"><img src="images/tut3.png" alt="" width="700px" height="567px"></a>
 
 ### Provision Client for Examples
 
@@ -81,7 +81,7 @@ When prompted, provide credentials for the OpenDXL Broker Management Console or 
 
 The output should appear as follows:
 
-<a href="images/tut4.png"><img src="images/tut4.png" alt="" width="700px" height="566"></a>
+<a href="images/tut4.png"><img src="images/tut4.png" alt="" width="700px" height="566px"></a>
 
 ### Run the Events Example
 
@@ -95,6 +95,6 @@ python opendxl-client-python/examples/basic/event_example.py
 
 The output should appear as follows:
 
-<a href="images/tut5.png"><img src="images/tut5.png" alt="" width="700px" height="566"></a>
+<a href="images/tut5.png"><img src="images/tut5.png" alt="" width="700px" height="566px"></a>
 
-<a href="images/tut6.png"><img src="images/tut6.png" alt="" width="700px" height="566"></a>
+<a href="images/tut6.png"><img src="images/tut6.png" alt="" width="700px" height="566px"></a>

@@ -1,6 +1,6 @@
 This page walks through some of the features of the OpenDXL Environment Console's Terminal.
 
-<img src="images/terminal.png"/>
+<img src="images/terminal.png" width="700px" height="597px"/>
 
 The terminal allows access to a **`bash`** shell for the purpose of executing commands and managing files within the OpenDXL environment.
 

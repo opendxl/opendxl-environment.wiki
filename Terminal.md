@@ -19,9 +19,9 @@ The following table details how to perform copy and paste operations in the term
 
 ### Docker Hostname Resolution
 
-The OpenDXL Environment defines the explicit host name **`dockerhost`** that resolves to the host that is running the OpenDXL Environment container. 
+The OpenDXL Environment defines the explicit host name **`dockerhost`** (in `/etc/hosts`) that resolves to the host that is running the OpenDXL Environment container. 
 
-This is especially useful for accessing services that are exposed by other containers on the same host. For example, this host name could be used to resolve to the services exposed by an [OpenDXL Broker](https://github.com/opendxl/opendxl-broker/) container. A common use case for this would be configuration provisioning of an OpenDXL Client (See [this example](Run-Client-Examples#provision-client-for-examples) for more information).
+This is especially useful for accessing other container's ports on the same host. For example, this host name could be used to resolve to the management port exposed by an [OpenDXL Broker](https://github.com/opendxl/opendxl-broker/) container. A common use case for this would be configuration provisioning of an OpenDXL Client (See [this example](Run-Client-Examples#provision-client-for-examples) for more information).
 
 
 

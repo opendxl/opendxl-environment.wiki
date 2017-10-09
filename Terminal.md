@@ -23,5 +23,7 @@ The OpenDXL Environment defines the explicit host name **`dockerhost`** (in `/et
 
 This is especially useful for accessing other container's ports on the same host. For example, this host name could be used to resolve to the management port exposed by an [OpenDXL Broker](https://github.com/opendxl/opendxl-broker/) container. A common use case for this would be configuration provisioning of an OpenDXL Client (See [this example](Run-Client-Examples#provision-client-for-examples) for more information).
 
+<img src="images/terminal.png" width="75px"/>
+
 
 

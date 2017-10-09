@@ -4,7 +4,7 @@ This page walks through the steps necessary to install the OpenDXL Environment u
 
 Prior to installing the OpenDXL Environment, create a root "opendxl" directory. This root directory will be common across OpenDXL application and clients. 
 
-[ ![](images/createopendxldir.png) ](images/createopendxldir.png)
+<a href="images/createopendxldir.png"><img src="images/createopendxldir.png" alt="" width="700px" height="330px"></a>
 
 The structure should appear as follows:
 
@@ -83,7 +83,7 @@ The output should appear similar to the following:
 
 `192.168.99.100`
 
-[ ![](images/console.png) ](images/console.png)
+<a href="images/console.png"><img src="images/console.png" alt="" width="700px" height="567px"></a>
 
 The browser should display the environment console as shown above. See the [Environment Console Documentation](Console-Overview) for more information on using the console.
 

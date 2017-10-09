@@ -1,6 +1,6 @@
 This page walks through some of the features of the OpenDXL Environment Console's File Editor.
 
-[ ![](images/fileeditor.png)](images/fileeditor.png)
+<a href="images/fileeditor.png"><img src="images/fileeditor.png" alt="" width="700px" height="597px"></a>
 
 The following table details how to perform cut, copy, paste, and undo commands in the editor:
 
